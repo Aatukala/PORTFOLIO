@@ -1,0 +1,5 @@
+nimi = input("Kirjoita nimesi ")
+print ("Nimesi on " + nimi)
+ika = input("Kerro kuinka vanha olet ")
+print ("Ikäsi on " + ika + " ja olet vanha.")
+print(type(ika))
